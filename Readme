@@ -1,0 +1,4 @@
+Create a .env file
+provide your EMAIL= example@gmail.com
+provide your GOOGLE_PASSWORD= your_google_password
+provide your APP_PASSWORD= your_app_password
